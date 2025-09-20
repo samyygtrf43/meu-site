@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assistência da SAMY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <div class="logo">Assistência <span>da SAMY</span></div>
+    <nav>
+      <ul>
+        <li><a href="#home">Início</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Assistência de Celulares</h1>
+      <p>Conserto rápido, seguro e de confiança.</p>
+      <a href="#contato" class="btn neon-btn">Solicitar Orçamento</a>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="cards">
+      <div class="card fade-in">📱 Trasferencia de arquivos/Pen drives</div>
+      <div class="card fade-in">🔋 Criaçao de manuntençao de contas pix e bancarias</div>
+      <div class="card fade-in">⚙️ Remoçao de Virus Fantasma</div>
+      <div class="card fade-in">💾 Atualização de Software</div>
+      <div class="card fade-in">🎧 formataçao e reset de aparelhos</div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="sobre fade-in">
+    <h2>Sobre Nós</h2>
+    <p>Na <strong>Assistência da SAMY</strong> 100% Profissionalismo.
+       Trabalho com qualidade, rapidez e transparência.</p>
+  </section>
+
+<!-- Contato -->
+<section id="contato" class="contato fade-in">
+  <h2>Fale Conosco</h2>
+  <form id="whatsappForm">
+    <input type="text" id="nome" placeholder="Seu nome" required>
+    <input type="tel" id="telefone" placeholder="Seu WhatsApp" required>
+    <textarea id="mensagem" placeholder="Descreva o problema" required></textarea>
+    <button type="submit" class="neon-btn">Enviar via WhatsApp</button>
+  </form>
+</section>
+
+
+<script>
+  document.getElementById("whatsappForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let nome = document.getElementById("nome").value;
+    let telefone = document.getElementById("telefone").value;
+    let mensagem = document.getElementById("mensagem").value;
+
+    let texto = `Olá, meu nome é ${nome}.%0A` +
+                `Meu WhatsApp: ${telefone}.%0A` +
+                `Problema: ${mensagem}`;
+
+    let url = `https://api.whatsapp.com/send?phone=5592992560443&text=${texto}`;
+
+    window.open(url, "_blank");
+  });
+</script>
+
+  
+  });
+</script>
+
+
+  
+    <!-- Navbar -->
+<header>
+  <div class="logo">Assistência <span>SAMY</span></div>
+  <nav>
+    <ul>
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#precos">Preços</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ... outras seções ... -->
+
+<!-- Preços -->
+<section id="precos" class="precos fade-in">
+  <h2>Tabela de Preços</h2>
+  <div class="tabela-precos">
+    
+    <div class="card">
+      <h3>Serviços básicos</h3>
+      <p>Configuração inicial (Pix, e-mail, contas, apps) <span>R$20</span></p>
+      <p>Atualização de software <span>R$30</span></p>
+      <p>Reset / Formatação do aparelho <span>R$25</span></p>
+    </div>
+
+    <div class="card">
+      <h3>Serviços de transferência</h3>
+      <p>Transferência até 30GB (fotos, músicas, vídeos, docs) <span>R$50</span></p>
+      <p>Cada 10GB extra <span>R$10</span></p>
+    </div>
+
+    <div class="card">
+      <h3>Pacotes</h3>
+      <p>Configuração + Transferência <span>R$60</span></p>
+      <p>Configuração + Reset <span>R$40</span></p>
+      <p>Pacote completo (Tudo incluso) <span>R$100</span></p>
+    </div>
+
+    <div class="observacoes">
+      <h4>⚠️ Observações</h4>
+      <ul>
+        <li>Os valores podem variar de acordo com o tamanho dos arquivos e o tempo do serviço.</li>
+        <li>O pagamento pode ser feito via PIX.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+<!-- Rodapé -->
+  <footer>
+    <p>© 2025 Assistência da SAMY | Todos os direitos reservados</p>
+
+
+  </footer>
+</body>
+</html>
